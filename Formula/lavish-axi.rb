@@ -1,8 +1,8 @@
 class LavishAxi < Formula
   desc "Editor for HTML artifacts"
   homepage "https://github.com/kunchenguid/lavish-axi"
-  url "https://registry.npmjs.org/lavish-axi/-/lavish-axi-0.1.98.tgz"
-  sha256 "429d796a03771a759d1df8967a58ff596ad5b5634a6382a530b4f917ea67d0fb"
+  url "https://registry.npmjs.org/lavish-axi/-/lavish-axi-0.1.99.tgz"
+  sha256 "9176d50c9d6d133f7f6990fbdc52f5b47919d3f70099f0fc6d1871c593c02bcb"
   license "MIT"
 
   depends_on "node"
